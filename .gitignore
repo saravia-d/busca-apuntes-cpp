@@ -1,0 +1,13 @@
+/build/
+/out/
+/demo-1000/
+/demo-local/
+/apuntes-personales/
+CMakeUserPresets.json
+.vs/
+.vscode/
+.idea/
+.DS_Store
+*.exe
+*.obj
+*.o

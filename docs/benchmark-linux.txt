@@ -1,0 +1,11 @@
+Apuntes: 1000
+Términos distintos del índice: 1218
+Consultas: 12 × 5 repeticiones
+Resultados completos idénticos: 60/60
+
+Construcción del índice (mediana, ms): 7.1746
+Búsqueda lineal (mediana, ms):         4.5222
+Búsqueda lineal (p95, ms):             4.7543
+Búsqueda indexada (mediana, ms):       0.0314
+Búsqueda indexada (p95, ms):           0.0476
+Umbral aproximado de amortización: 2 consultas
